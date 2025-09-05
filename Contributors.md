@@ -33,6 +33,7 @@
 - Ahmed Abouelnaga
 - Patty
 - Vivek Gupta
+- Aagam Parekh - https://github.com/aagparekh 
 - bimo105108
 - DKshetry
 -[Hakimo abdikadir](https://github.com/hikmaladan)
@@ -2282,7 +2283,6 @@ Cloudman
 - [Firewooood](https://github.com/Firewooood)
 -[luisdiaz327](https://github.com/luisdiaz327)
 -[Liso Mhlana](https://github.com/Nateliso)
--[shabnamRaza](https://github.com/ShabnamRaza)
 -[mattmoodie](https://github.com/mattmoodie)
 -[Aswanth Manoharan](https://github.com/AswanthAnu)
 - [Likhitha Shree L C](https://github.com/Likhitha-talent)
